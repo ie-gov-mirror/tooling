@@ -4,10 +4,13 @@ Irish public-sector repositories that have been deleted, made private, or otherw
 
 Generated from `manifest/tombstones.csv`. Do not edit by hand.
 
-## Nothing currently missing
+**1 repositories** recorded across 1 namespaces.
 
-Every tracked repository that disappeared upstream has since returned.
+## ogcio (1)
 
+| Repository | Last seen | Detected gone | Mirror |
+|---|---|---|---|
+| `ogcio/wagtail-sitemap-seo` | 2026-12-07 | 2026-12-09 | [ogcio.wagtail-sitemap-seo](https://github.com/ie-gov-mirror/ogcio.wagtail-sitemap-seo) |
 
 ## Disappeared, then came back
 
